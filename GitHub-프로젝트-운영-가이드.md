@@ -28,14 +28,15 @@ ABMS 팀의 GitHub 운영 규칙을 **작업 가능한 기준**으로 통일하�
 
 - **기준 브랜치:** `main`
 - **작업 브랜치:** `feature/*`, `fix/*`, `refactor/*`, `hotfix/*`, `chore/*`, `docs/*`
+- **이슈 번호 명시:** `feature/<이슈번호>-<slug>` 이슈번호를 앞에 명시
 - **운영 원칙:** `main` 직접 푸시 금지, PR로만 머지, 머지 후 작업 브랜치 삭제
 
 **예시**
 ```text
-feature/employee-search
-fix/login-timeout
-refactor/order-service-split
-hotfix/payment-null-pointer
+feature/<이슈번호>-employee-search
+fix/<이슈번호>-login-timeout
+refactor/<이슈번호>-order-service-split
+hotfix/<이슈번호>-payment-null-pointer
 ```
 
 
